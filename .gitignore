@@ -12,6 +12,7 @@ __pycache__/
 /results/
 *.npz
 *.tar.gz
+*.zip
 *.pt
 *.pth
 *.ckpt
