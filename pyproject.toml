@@ -5,8 +5,9 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "optctrl"
 version = "0.1.0"
-description = "Leis de aprendizado de redes neurais sob a otica da teoria de controle (PFC, CEFET-MG)"
+description = "Leis de aprendizado de redes neurais sob a otica da teoria de controle (PFC, UFCI-MG)"
 authors = [{ name = "Laura Inês Freitas Campos" }]
+license = { text = "MIT" }
 readme = "README.md"
 requires-python = ">=3.10"
 # torch/torchvision: no Windows, instale ANTES a versao com CUDA pelo seletor de
