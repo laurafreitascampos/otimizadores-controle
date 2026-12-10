@@ -12,7 +12,7 @@ Protocolo de divisao (mesmo do Lab de IA):
     que reportam direto no teste).
 
 Datasets que nao cabem na GPU (CIFAR com aumento de dados, Tiny-ImageNet)
-vao precisar de um caminho com DataLoader: TODO quando chegar no CIFAR.
+vao precisar de um caminho com DataLoader: TODO quando chegar no CIFAR (issue #10).
 """
 
 import torch

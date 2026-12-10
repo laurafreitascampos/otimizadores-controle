@@ -16,3 +16,4 @@ marque como substituídas.
 | 09/12/2026 | `pfc-relatorio-repo.zip` removido da raiz e `*.zip` no `.gitignore` | O zip era cópia do que já estava versionado; arquivos binários grandes não vão para o git |
 | 10/12/2026 | Ambiente com `venv` (não conda) | Basta instalar o PyTorch com CUDA pelo seletor do site e depois `pip install -e`; conda não acrescenta nada aqui |
 | 10/12/2026 | Licença MIT e `CITATION.cff` | Permite reúso com atribuição e faz o GitHub mostrar o botão "Cite this repository" |
+| 10/12/2026 | Pendências viram issues no GitHub (rótulos `pfc2`, `ideia-orientador`, `organizacao`); os ⬜ dos .md apontam para elas | Dá para fechar cada pendência com o commit (`fecha #N`) e ver tudo numa lista só. Reuniões com o orientador não viram issue: dependem da agenda dele |
