@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "Se usar este código, cite-o como abaixo."
+title: "otimizadores-controle: leis de aprendizado de redes neurais sob a ótica da teoria de controle"
+type: software
+authors:
+  - family-names: Campos
+    given-names: Laura Inês Freitas
+version: "1.0-pfc1"
+date-released: "2026-11-28"
+license: MIT
+repository-code: "https://github.com/laurafreitascampos/otimizadores-controle"
+abstract: >-
+  Código do Projeto Final de Curso (Engenharia Elétrica, UFCI-MG) que analisa
+  SGD, SGD com momento, Adam e suas variações PID como sistemas de controle em
+  tempo discreto: replicação de artigos, comparação justa entre otimizadores e
+  análise de estabilidade.
+keywords:
+  - leis de aprendizado
+  - redes neurais
+  - teoria de controle
+  - otimizadores PID
+references:
+  - type: report
+    title: "Análise de estabilidade de algoritmos aplicados ao treinamento de redes neurais artificiais"
+    authors:
+      - family-names: Campos
+        given-names: Laura Inês Freitas
+      - family-names: Oliveira
+        given-names: Everthon de Souza
+    institution:
+      name: "Universidade Federal de Ciência e Inovação de Minas Gerais (UFCI-MG)"
+    year: 2026
+    notes: "Texto final do Projeto Final de Curso I, submetido em 28 nov. 2026."

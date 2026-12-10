@@ -4,8 +4,11 @@ Leis de aprendizado de redes neurais (SGD, SGD-Momentum, Adam e variações PID)
 analisadas como **sistemas de controle em tempo discreto**: replicação de
 artigos, comparação justa entre otimizadores e análise de estabilidade.
 
-Projeto Final de Curso (PFC), Engenharia Elétrica, CEFET-MG.
+Projeto Final de Curso (PFC), Engenharia Elétrica, UFCI-MG (antigo CEFET-MG).
 Autora: **Laura Inês Freitas Campos**. Orientação: Prof. Dr. Everthon de Souza Oliveira.
+
+[![testes](https://github.com/laurafreitascampos/otimizadores-controle/actions/workflows/tests.yml/badge.svg)](https://github.com/laurafreitascampos/otimizadores-controle/actions/workflows/tests.yml)
+[![licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue.svg)](LICENSE)
 
 Este repositório evolui o trabalho do Laboratório de IA
 ([analise-de-otimizadores-ML](https://github.com/laurafreitascampos/analise-de-otimizadores-ML)).
@@ -30,7 +33,7 @@ reaproveitável fica no pacote `optctrl`.
 │   └── dai2023_adampid/   Adam-PID (Dai et al., 2023), vindo do Lab de IA
 ├── reference/numpy/  implementação pedagógica em NumPy puro (Lab de IA)
 ├── tests/            equivalências exatas entre os otimizadores (P = SGD, PI = momentum, ...)
-├── docs/             decisões e migração
+├── docs/             decisões (decisoes.md), migração e relatório em LaTeX
 └── results/          saídas dos experimentos (fora do git)
 ```
 
@@ -91,6 +94,24 @@ Herdado do Lab de IA:
 
 Exceção: replicações de artigos que reportam direto no teste usam
 `eval_on: test` e `val_size: 0`, documentado no config.
+
+## Publicações
+
+- L. I. F. Campos e E. S. Oliveira. "Análise de estabilidade de algoritmos
+  aplicados ao treinamento de redes neurais artificiais." Texto final do
+  Projeto Final de Curso I, Engenharia Elétrica, UFCI-MG, nov. 2026.
+  Código correspondente: tag
+  [`v1.0-pfc1`](https://github.com/laurafreitascampos/otimizadores-controle/releases/tag/v1.0-pfc1).
+
+## Como citar
+
+Use o botão **Cite this repository** na lateral da página do GitHub
+(gerado a partir de [`CITATION.cff`](CITATION.cff)).
+
+## Licença
+
+[MIT](LICENSE). Pode usar, modificar e redistribuir, mantendo o aviso de
+autoria.
 
 ## Referências principais
 
