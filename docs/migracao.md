@@ -11,9 +11,9 @@ antigo fica congelado como registro do trabalho entregue (sugestão: tag `v1.0-l
 | `tune_mnist.py`: divisão treino/val/teste | `optctrl.data.load_splits` | ✅ |
 | `tune_mnist.py`: `train_eval` | `optctrl.training.train_eval` | ✅ |
 | `tune_mnist.py`: energia/CO₂ | `optctrl.metrics.energy` | ✅ (`--energy` no `train.py`) |
-| `tune_mnist.py`: fases grid → confirm → dterm → final | `scripts/tune.py` | ⬜ próximo passo: versão genérica dirigida por config |
+| `tune_mnist.py`: fases grid → confirm → dterm → final | `scripts/tune.py` | ⬜ [#3](https://github.com/laurafreitascampos/otimizadores-controle/issues/3): versão genérica dirigida por config |
 | `core.py`, `conv.py` | `reference/numpy/` | ✅ copiados sem alteração |
-| `make_figs_mlp.py`, `make_figs.py`, `make_efficiency.py` | `scripts/` | ⬜ portar sob demanda, lendo o novo formato de `results.json` |
+| `make_figs_mlp.py`, `make_figs.py`, `make_efficiency.py` | `scripts/` | ⬜ [#4](https://github.com/laurafreitascampos/otimizadores-controle/issues/4): portar sob demanda, lendo o novo formato de `results.json` |
 | `run_experiment.py`, `tune_pid.py`, `confirm_seeds.py` (CIFAR, NumPy) | — | não migrados; o CIFAR será refeito em PyTorch com DataLoader |
 | `experiments/tune_*/*.json`, `results.json`, `imagens/` | — | ficam no repositório antigo (resultados do trabalho entregue) |
 | `baixar_mnist.py` | — | desnecessário: o torchvision baixa sozinho |

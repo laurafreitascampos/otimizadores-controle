@@ -13,10 +13,10 @@ registrar **o que o artigo diz, o que o código público faz e o que observamos*
 
 | Item do artigo | Script / config | Hardware | Status |
 |---|---|---|---|
-| Fig. 2: overshoot no toy de De Jong | `toy_dejong.py` | CPU, segundos | ⬜ rodar e interpretar |
-| Fig. 4: MLP no MNIST, 10 execuções | `configs/fig4_mnist_paper.yaml`, `configs/fig4_mnist_repo.yaml` | GTX 1650, minutos | ⬜ |
-| Tab. 1: ResNet-110 / DenseNet-100-12 no CIFAR | (a fazer: caminho com DataLoader) | GTX 1650, horas por execução | ⬜ |
-| Tab. 1: modelos grandes, Fig. 5, Fig. 6 | — | fora do alcance local | ⬜ avaliar Kaggle/Colab ou réplica do fenômeno com ResNet-20/32/56 |
+| Fig. 2: overshoot no toy de De Jong | `toy_dejong.py` | CPU, segundos | ⬜ [#5](https://github.com/laurafreitascampos/otimizadores-controle/issues/5) rodar e interpretar |
+| Fig. 4: MLP no MNIST, 10 execuções | `configs/fig4_mnist_paper.yaml`, `configs/fig4_mnist_repo.yaml` | GTX 1650, minutos | ⬜ [#6](https://github.com/laurafreitascampos/otimizadores-controle/issues/6) |
+| Tab. 1: ResNet-110 / DenseNet-100-12 no CIFAR | (a fazer: caminho com DataLoader) | GTX 1650, horas por execução | ⬜ [#10](https://github.com/laurafreitascampos/otimizadores-controle/issues/10) |
+| Tab. 1: modelos grandes, Fig. 5, Fig. 6 | — | fora do alcance local | ⬜ [#11](https://github.com/laurafreitascampos/otimizadores-controle/issues/11) avaliar Kaggle/Colab ou réplica do fenômeno com ResNet-20/32/56 |
 
 ## Como rodar
 
@@ -35,12 +35,12 @@ python scripts/plot_curves.py results/an2018_fig4_mnist_repo/<timestamp>/results
 | # | Onde | Artigo diz | Código público faz | Observado aqui |
 |---|---|---|---|---|
 | D1 | Forma do update | Eq. (10): θ ← θ + V + Kd·D, com lr dentro de V | θ ← θ − lr·(g + I·I_buf + D·D_buf) | As duas formas são equivalentes a menos do **sinal** de Kd: `SGD_PID(Kd=k)` ≡ `SGD_PID_Paper(Kd=−lr·k)` (teste `test_separated_and_paper_forms_differ_by_sign_of_D`) |
-| D2 | Valor de Kd | Eq. (14): com r = 0,01, Kd ≈ 1854,6 | D = 100 multiplicado por lr → Kd efetivo = 1 | ⬜ `pid_paper_eq14` em `fig4_mnist_paper.yaml`. Ver também a issue #11 do repositório original |
-| D3 | Sinal do termo D | +Kd·D (Eqs. 9 e 10) | −lr·Kd·D | ⬜ qual linha do `toy_dejong.py` reproduz a Fig. 2? |
+| D2 | Valor de Kd | Eq. (14): com r = 0,01, Kd ≈ 1854,6 | D = 100 multiplicado por lr → Kd efetivo = 1 | ⬜ [#7](https://github.com/laurafreitascampos/otimizadores-controle/issues/7): `pid_paper_eq14` em `fig4_mnist_paper.yaml`. Ver também a [issue 11 do tensorboy/PIDOptimizer](https://github.com/tensorboy/PIDOptimizer/issues/11) |
+| D3 | Sinal do termo D | +Kd·D (Eqs. 9 e 10) | −lr·Kd·D | ⬜ [#8](https://github.com/laurafreitascampos/otimizadores-controle/issues/8): qual linha do `toy_dejong.py` reproduz a Fig. 2? |
 | D4 | Batch do MNIST | 128 | 100 | dois configs, um para cada |
 | D5 | Weight decay | não mencionado | 1e-4 | usado nos dois configs |
 | D6 | Eq. (8) (overshoot) | (θmax − θ*)/θ* | — | indefinida para θ* = 0; usamos a normalização pela distância inicial (`optctrl.metrics.overshoot`) |
-| D7 | Material suplementar | citado para as derivações das Eqs. (7) e (12) | — | indisponível (issue #6 do repositório original) |
+| D7 | Material suplementar | citado para as derivações das Eqs. (7) e (12) | — | indisponível ([issue 6 do tensorboy/PIDOptimizer](https://github.com/tensorboy/PIDOptimizer/issues/6)) |
 | D8 | Inicialização do D_buf | — | referência ao tensor do gradiente, alterada in-place nos 1–2 primeiros passos | aqui g₋₁ = 0; diferença só no transiente |
 
 ## Hipóteses a testar

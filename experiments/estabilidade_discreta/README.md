@@ -143,7 +143,7 @@ Depois de rodar a varredura, gere de novo o mapa 3 com o λmax medido:
 
 ### Resultados
 
-⬜ preencher depois de rodar: λmax, concordância teoria × prática, figuras.
+⬜ [#9](https://github.com/laurafreitascampos/otimizadores-controle/issues/9) preencher depois de rodar: λmax, concordância teoria × prática, figuras.
 
 **Cuidados na interpretação:**
 - λmax é medido **na inicialização**. Durante o treino a curvatura muda, então
